@@ -20,5 +20,5 @@ Python | C# | OpenCV | Git & GitHub | VS Code
 Build impactful AI projects, deepen my understanding of Computer Vision, and prepare for advanced academic and professional paths in AI.
 
 Contact Me: 
-📧 Email: info@nohannad-hossein.ir
+📧 Email: info@mohammad-hossein.ir
 📷 Instagram: https://instagram.com/alizade.ai
